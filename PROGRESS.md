@@ -1,0 +1,5 @@
+# Progress Tracker
+
+| Date | Problem | Topic | Difficulty | Status | Time Taken |
+| --- | --- | --- | --- | --- | --- |
+| 06/12 | - | - | - | - | - |
