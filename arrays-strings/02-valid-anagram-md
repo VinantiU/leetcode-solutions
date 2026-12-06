@@ -1,0 +1,22 @@
+# 02 - Valid Anagram
+
+**Link:** https://leetcode.com/problems/valid-anagram/
+**Topic:** Arrays & Strings
+**Difficulty:** Easy
+
+## Problem
+Check if `t` is an anagram of `s`.
+
+## Approach
+Count frequency of each letter (a-z) using array size 26. +1 for s, -1 for t. If all zero -> true.
+
+## Complexity
+- Time: O(n)
+- Space: O(1) - only 26 letters
+
+## Test Cases
+- Test 1: s = "anagram", t = "nagaram" -> true ✅
+- Test 2 (Edge): s = "rat", t = "car" -> false ✅
+
+## Screenshot
+- Output: true verified in VS Code terminal

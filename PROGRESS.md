@@ -2,4 +2,5 @@
 
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 | --- | --- | --- | --- | --- | --- |
-| 06/12 | - | - | - | - | - |
+| 06/12 | Two Sum | Arrays & Strings | Easy | ✅ Done | 15 min |
+| 06/12 | Valid Anagram | Arrays & Strings | Easy | ✅ Done | 10 min |
